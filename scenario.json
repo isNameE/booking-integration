@@ -1,0 +1,20 @@
+[
+  {
+    "request_id": "d-1",
+    "room": "ALPHA",
+    "day": "2027-06-14",
+    "hour": 10
+  },
+  {
+    "request_id": "d-1",
+    "room": "ALPHA",
+    "day": "2027-06-14",
+    "hour": 10
+  },
+  {
+    "request_id": "d-2",
+    "room": "ALPHA",
+    "day": "2027-06-14",
+    "hour": 10
+  }
+]
